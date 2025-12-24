@@ -1,0 +1,5 @@
+{
+  "name": "Bash2CMD Translator",
+  "description": "A professional-grade tool to instantly translate Linux Bash commands into Windows CMD (and PowerShell) equivalents with detailed explanations.",
+  "requestFramePermissions": []
+}
